@@ -125,12 +125,17 @@ This grid type displays the posts in a ladder type fashion where the post image 
 This grid type creates a gutterless grid of posts where the post text is displayed upon hovering over the post image.
 
 `portfolio`
+
 This fancy grid type displays the posts retrieved in varying sizes randomly by using Masonry (bundled with Isotope). The varying sizes are as follows:
 
 470px x 470px
+
 940px x 470px
+
 470px x 940px
+
 940px x 940px
+
 
 The post information can be viewed by hovering over the image.
 _Please not that in order to use this grid type it is necessary to have a portfolio custom post type and it must be defined when using the shortcode_
