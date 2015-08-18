@@ -30,7 +30,6 @@ Example:
 * Title
 * Featured Image
 * Excerpt
-* Date
 * View Project Link
 
 ***
@@ -51,7 +50,7 @@ Example:
 
 Used for adding an identification name to the element which will contain the posts.
 
-_Default: owl-slider-wrapper_
+_Default: owl-slider-wrapper_ (deprecated, now it's uus-owl-slider-id and only for the owl slider)
 
 Example:
 
@@ -107,7 +106,7 @@ Example:
 
 `gridtype`(optional)
 
-Allows the user to choose between three different grid types.
+Allows the user to choose between four different grid types.
 
 _Default: default_
 
@@ -125,6 +124,16 @@ This grid type displays the posts in a ladder type fashion where the post image 
 
 This grid type creates a gutterless grid of posts where the post text is displayed upon hovering over the post image.
 
+`portfolio`
+This fancy grid type displays the posts retrieved in varying sizes randomly by using Masonry (bundled with Isotope). The varying sizes are as follows:
+
+470px x 470px
+940px x 470px
+470px x 940px
+940px x 940px
+
+The post information can be viewed by hovering over the image.
+_Please not that in order to use this grid type it is necessary to have a portfolio custom post type and it must be defined when using the shortcode_
 Example:
 
 `[posts gridtype="ladder"]`
