@@ -138,10 +138,17 @@ This fancy grid type displays the posts retrieved in varying sizes randomly by u
 
 
 The post information can be viewed by hovering over the image.
+
 _Please not that in order to use this grid type it is necessary to have a portfolio custom post type and it must be defined when using the shortcode_
-Example:
+
+Example 1:
 
 `[posts gridtype="ladder"]`
+
+Example 2:
+
+`[posts numcols=3 numposts=-1 cptname=portfolio gridtype=portfolio buttontext="View Project" lazyload=true]`
+
 
 ***
 
