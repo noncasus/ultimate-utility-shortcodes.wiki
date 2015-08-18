@@ -38,6 +38,7 @@ Example:
 * id
 * numcols
 * cptname
+* showexcerpt
 * gridtype
 * type
 * orderby
@@ -102,6 +103,13 @@ Example:
 
 `[posts cptname="projects"]`
 
+***
+
+`showexcerpt` (optional)
+
+This attribute determines whether or not an excerpt will be displayed on a grid.
+
+_Default: true_
 ***
 
 `gridtype`(optional)
